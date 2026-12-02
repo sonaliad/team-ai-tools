@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "team-ai-tools"
+version = "0.1.0"
+description = "A small local toolkit of AI assistant skills"
+authors = []
+readme = "README.md"
+packages = [{ include = "team_skills_mcp" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastmcp = "^2.12.0"
+pyyaml = "^6.0.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

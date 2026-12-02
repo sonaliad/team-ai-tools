@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+dist/
+build/
+.DS_Store
+.env
+.env.*
+!.env.example
+.coverage
+.mypy_cache/
+.ruff_cache/
+.tox/
